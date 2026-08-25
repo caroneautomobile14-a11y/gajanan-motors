@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>gajanan motors | Premium Cars, Honest Deals</title>
+
+  <style>
+    /* BASIC SETTINGS */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      /* use semi-opaque so hero bg can show if header overlaps */
+      background-color: rgba(34, 34, 34, 0.95);
+      color: white;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo h1 { margin: 0; font-size: 28px; }
+    .logo p { margin: 3px 0 0; font-size: 14px; }
+    nav { margin-top: 10px; }
+    nav a { color: white; text-decoration: none; margin-left: 15px; }
+    nav a:hover { text-decoration: underline; }
+
+    /* HERO SECTION */
+    /* Replace 'images/hero-bg.jpg' with the filename you uploaded for the hero background */
+    .hero {
+      color: #fff;
+      text-align: center;
+      padding: 60px 10%;
+      /* hero background with dark overlay for readable text */
+      background-image:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url('images/hero-bg.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero h2 { font-size: 36px; margin-bottom: 10px; }
+    .hero p { max-width: 750px; margin: 10px auto; }
+
+    /* BUTTONS */
+    .button {
+      display: inline-block;
+      background-color: #222;
+      color: white;
+      padding: 12px 22px;
+      margin: 10px 5px;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    .button:hover { background-color: #555; }
+
+    /* GENERAL SECTIONS */
+    section { padding: 50px 10%; }
+    section h2 { text-align: center; font-size: 30px; }
+    .section-intro { text-align: center; max-width: 700px; margin: 0 auto 30px; }
+
+    /* INFORMATION SECTION */
+    .info-box {
+      background-color: white;
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 5px;
+      color: #222;
+    }
+
+    /* IMAGE GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    /* SERVICES */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .service-box {
+      background-color: white;
+      padding: 25px;
+      border-radius: 5px;
+    }
+
+    /* BUY AND SELL */
+    .buy-sell-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    .buy-sell-box {
+      background-color: white;
+      padding: 30px;
+      border-radius: 5px;
+    }
+
+    /* INQUIRY FORM */
+    .form-container {
+      background-color: white;
+      max-width: 700px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 5px;
+    }
+    label { display: block; margin-top: 15px; font-weight: bold; }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    textarea { resize: vertical; }
+    button { margin-top: 20px; padding: 12px 25px; background-color: #222; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background-color: #555; }
+
+    /* CONTACT */
+    .contact-box {
+      background-color: white;
+      max-width: 700px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 5px;
+      text-align: center;
+      color: #222;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    /* MOBILE DESIGN */
+    @media (max-width: 700px) {
+      header { justify-content: center; text-align: center; }
+      nav { width: 100%; }
+      nav a { display: inline-block; margin: 8px; }
+      .hero h2 { font-size: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <h1>gajanan motors</h1>
+      <p>Premium Cars, Honest Deals.</p>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#cars">Our Cars</a>
+      <a href="#services">Services</a>
+      <a href="#buy-sell">Buy & Sell</a>
+      <a href="#inquiry">Inquiry</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <h2>Premium Cars, Honest Deals.</h2>
+
+    <p>Welcome to Car One Automobile. We specialize in buying and selling quality pre-owned cars with honest dealing, transparent communication and customer support.</p>
+
+    <p>Whether you want to buy your next car or sell your current vehicle, we are here to help.</p>
+
+    <a href="#cars" class="button">View Our Cars</a>
+    <a href="#sell-car" class="button">Sell Your Car</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About gajanan motors</h2>
+
+    <div class="info-box">
+      <p>gajanan motors is a pre-owned car business focused on helping customers buy and sell used vehicles through a simple and transparent process.</p>
+
+      <p>Our aim is to provide clear information, honest communication and reliable customer support.</p>
+
+      <p><strong>Premium Cars, Honest Deals.</strong></p>
+    </div>
+  </section>
+
+  <!-- CAR IMAGE GALLERY -->
+  <section id="cars">
+    <h2>Our Pre-Owned Cars</h2>
+
+    <p class="section-intro">Explore our collection of pre-owned vehicles. Contact us: <a href="tel:+919824887196">+91 98248 87196</a> or <a href="https://wa.me/919824887196" target="_blank" rel="noopener noreferrer">WhatsApp</a>. Contact us for current availability and complete details.</p>
+
+    <div class="gallery">
+      <!-- Gallery images (hotlinked or local as provided earlier) -->
+      <a href="https://ibb.co/vxsBDYDw"><img src="https://i.ibb.co/BV4PwNwz/Whats-App-Image-2026-08-25-at-3-35-49-PM-1.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-49-PM-1" border="0"></a>
+<a href="https://ibb.co/BVTw54Tz"><img src="https://i.ibb.co/jv3HPV36/Whats-App-Image-2026-08-25-at-3-35-49-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-49-PM" border="0"></a>
+<a href="https://ibb.co/ymXq65y5"><img src="https://i.ibb.co/NgsK9pjp/Whats-App-Image-2026-08-25-at-3-35-46-PM-1.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-46-PM-1" border="0"></a>
+<a href="https://ibb.co/bchkVkF"><img src="https://i.ibb.co/6jhkSk8/Whats-App-Image-2026-08-25-at-3-35-46-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-46-PM" border="0"></a>
+<a href="https://ibb.co/LdGZ3dVB"><img src="https://i.ibb.co/VYKqsYfb/Whats-App-Image-2026-08-25-at-3-35-45-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-45-PM" border="0"></a>
+ <a href="https://ibb.co/7tfb0156"><img src="https://i.ibb.co/whkY2zXx/Whats-App-Image-2026-08-25-at-3-35-44-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-44-PM" border="0"></a>
+<a href="https://ibb.co/TxJyrtpZ"><img src="https://i.ibb.co/cSRqxQMP/Whats-App-Image-2026-08-25-at-3-35-38-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-38-PM" border="0"></a>
+<a href="https://ibb.co/bjbGgFxG"><img src="https://i.ibb.co/gb4cMdGc/Whats-App-Image-2026-08-25-at-3-35-37-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-37-PM" border="0"></a>
+ <a href="https://ibb.co/DPdWFzhL"><img src="https://i.ibb.co/ym2PCdtV/Whats-App-Image-2026-08-25-at-3-35-27-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-27-PM" border="0"></a>
+<a href="https://ibb.co/4R8KBXys"><img src="https://i.ibb.co/v43V2T5s/Whats-App-Image-2026-08-25-at-3-35-23-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-23-PM" border="0"></a>
+<a href="https://ibb.co/JRdF73WQ"><img src="https://i.ibb.co/jv5ZMJ9R/Whats-App-Image-2026-08-25-at-3-35-22-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-22-PM" border="0"></a>
+<a href="https://ibb.co/pBSmTZHX"><img src="https://i.ibb.co/nNFWyfXk/Whats-App-Image-2026-08-25-at-3-35-21-PM.jpg" alt="Whats-App-Image-2026-08-25-at-3-35-21-PM" border="0"></a>
+  </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <p class="section-intro">We provide support for customers who want to buy or sell a pre-owned vehicle.</p>
+
+    <div class="services">
+      <div class="service-box">
+        <h3>Buy a Used Car</h3>
+        <p>Browse our available vehicles and contact us for more information.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Sell Your Car</h3>
+        <p>Share your vehicle details with us and discuss the selling process.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Vehicle Information</h3>
+        <p>Get information about available vehicles and their details.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Customer Support</h3>
+        <p>Contact us for inquiries and assistance regarding buying or selling your car.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUY AND SELL -->
+  <section id="buy-sell">
+    <h2>Buy or Sell Your Car</h2>
+
+    <div class="buy-sell-container">
+      <div class="buy-sell-box">
+        <h3>Looking to Buy a Car?</h3>
+        <p>Contact us to know about the vehicles currently available.</p>
+        <a href="#contact" class="button">Contact Us</a>
+      </div>
+
+      <div class="buy-sell-box" id="sell-car">
+        <h3>Want to Sell Your Car?</h3>
+        <p>Fill out the inquiry form and share basic details about your vehicle.</p>
+        <a href="#inquiry" class="button">Sell Your Car</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INQUIRY FORM -->
+  <section id="inquiry">
+    <h2>Send Us an Inquiry</h2>
+
+    <p class="section-intro">Fill in your details and let us know how we can help you.</p>
+
+    <div class="form-container">
+      <!-- Consider adding server form action or JavaScript to handle submission -->
+      <form method="post" action="/submit-inquiry">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" />
+
+        <label for="inquiry-type">What do you want to do?</label>
+        <select id="inquiry-type" name="inquiry_type" required>
+          <option value="">Select an option</option>
+          <option value="buy">I want to buy a car</option>
+          <option value="sell">I want to sell my car</option>
+          <option value="info">I need more information</option>
+          <option value="other">Other inquiry</option>
+        </select>
+
+        <label for="message">Car Details / Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Tell us about your car or inquiry..."></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+      <p><strong>gajanan motors</strong></p>
+      <p>Premium Cars, Honest Deals.</p>
+
+      <!-- UPDATED VALUES -->
+      <p><strong>Phone:</strong> <a href="tel:+919824887196">+91 98248 87196</a></p>
+
+      <p><strong>Email:</strong> <a href="mailto:gajananmotors1412@gmail.com">gajananmotors1412@gmail.com</a></p>
+
+      <p><strong>Address:</strong> Zundal</p>
+
+      <!-- Call button (uses the phone above) -->
+      <a href="tel:+919824887196" class="button">Call Us</a>
+
+      <!-- WhatsApp: use international number without + or spaces (e.g., 919824887196) -->
+      <a href="https://wa.me/919824887196" class="button" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>gajanan motors</h3>
+    <p>Premium Cars, Honest Deals.</p>
+    <p>© 2026 gajanan motors. All Rights Reserved.</p>
+    <p>Address: Zundal</p>
+  </footer>
+</body>
+
+</html>
